@@ -366,11 +366,10 @@ header {
 .steps img { display: block; width: 100%; aspect-ratio: 4/3; object-fit: cover; object-position: center; border: 1px solid var(--line); }
 .steps .fit-ryu { object-position: center 35%; }
 .steps .fit-deku { object-position: center 28%; }
-.steps .fit-hall { object-position: center 22%; }
+.steps .fit-hall { object-position: center 22%; max-width: 758px; }
 .steps figcaption { margin-top: 8px; color: var(--mute); font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }
 .steps figcaption span { color: var(--ember); font-family: var(--disp); margin-right: 6px; }
-.recband { min-height: clamp(220px, 28vw, 380px); background: url("assets/photos/tournament-hall.png") center 68% / cover no-repeat; border-bottom: 1px solid var(--line); }
-.card .ac { width: 100%; aspect-ratio: 16/9; object-fit: cover; object-position: center 22%; display: block; margin: -8px 0 18px; border: 1px solid var(--line); }
+.card .ac { width: 100%; max-width: 1141px; aspect-ratio: 16/9; object-fit: cover; object-position: center 22%; display: block; margin: -8px 0 18px; border: 1px solid var(--line); }
 
 footer { padding: 28px 0; border-top: 1px solid var(--line); font-size: 13px; color: var(--mute); }
 footer .wrap { display: flex; justify-content: space-between; gap: 16px 28px; flex-wrap: wrap; }
@@ -561,7 +560,6 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px 28px; fl
   </section>
 
   <section id="record" class="alt">
-    <div class="recband" role="img" aria-label="A packed hall of players at a trading card tournament"></div>
     <div class="wrap">
       <p class="eyebrow">Track record</p>
       <h2>Launches, programs, and play.</h2>
@@ -766,15 +764,11 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px 28px; fl
       <img src="assets/godpack-lion.png" alt="" width="226" height="226">
       <p class="eyebrow">Contact</p>
       <h2>Let’s build the next leading tabletop franchise.</h2>
-      <p class="lede" style="margin-left:auto;margin-right:auto">Built to scale. Ready for the right IP partner. For licensing, partnership, and distribution inquiries, write to the Chief Executive Officer or the Chief Operations Officer.</p>
+      <p class="lede" style="margin-left:auto;margin-right:auto">Built to scale. Ready for the right IP partner. For licensing, partnership, and distribution inquiries, write to our Chief Executive Officer.</p>
       <div class="mails">
         <div class="mailblock">
           <p class="who">Alex Alexopoulos, Chief Executive Officer</p>
           <a class="mail" href="mailto:ceo@godpackgames.com">ceo@godpackgames.com</a>
-        </div>
-        <div class="mailblock">
-          <p class="who">Garett Kiley, Chief Operations Officer</p>
-          <a class="mail" href="mailto:garett@godpackgames.com">garett@godpackgames.com</a>
         </div>
       </div>
       <span class="site">www.GodpackGames.com</span>
