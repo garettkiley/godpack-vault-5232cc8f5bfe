@@ -11,8 +11,8 @@
 <meta property="og:title" content="Godpack Games | Licensed Tabletop Games">
 <meta property="og:description" content="Godpack Games designs, produces, and launches licensed trading card games, board games, and hybrid products, with distribution and organized play built in.">
 <meta property="og:url" content="https://garettkiley.github.io/godpack-vault-5232cc8f5bfe/">
-<meta property="og:image" content="https://garettkiley.github.io/godpack-vault-5232cc8f5bfe/assets/photos/hero-cosmic.jpg">
-<meta property="og:image:alt" content="Alpha Clash key art">
+<meta property="og:image" content="https://garettkiley.github.io/godpack-vault-5232cc8f5bfe/assets/photos/goku.png">
+<meta property="og:image:alt" content="Dragon Ball Super key art">
 <meta name="theme-color" content="#0F0C0B">
 <link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -134,7 +134,7 @@ header {
 .hero-art {
   position: absolute;
   inset: 0;
-  background: url("assets/photos/hero-cosmic.jpg") center 42% / cover no-repeat;
+  background: url("assets/photos/goku.png") center 42% / cover no-repeat;
 }
 .hero-art::after {
   content: "";
@@ -360,6 +360,17 @@ header {
 .shot img { display: block; width: 100%; max-height: 520px; object-fit: cover; object-position: center 42%; border: 1px solid var(--line); }
 .shot figcaption { margin-top: 10px; color: var(--mute); font-size: 13px; }
 
+
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 36px; }
+.steps figure { margin: 0; }
+.steps img { display: block; width: 100%; aspect-ratio: 4/3; object-fit: cover; object-position: center; border: 1px solid var(--line); }
+.steps .fit-ryu { object-position: center 35%; }
+.steps .fit-deku { object-position: center 28%; }
+.steps figcaption { margin-top: 8px; color: var(--mute); font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }
+.steps figcaption span { color: var(--ember); font-family: var(--disp); margin-right: 6px; }
+.recband { min-height: clamp(220px, 28vw, 380px); background: url("assets/photos/tournament-hall.png") center 68% / cover no-repeat; border-bottom: 1px solid var(--line); }
+.card .ac { width: 100%; aspect-ratio: 16/9; object-fit: cover; object-position: center 22%; display: block; margin: -8px 0 18px; border: 1px solid var(--line); }
+
 footer { padding: 28px 0; border-top: 1px solid var(--line); font-size: 13px; color: var(--mute); }
 footer .wrap { display: flex; justify-content: space-between; gap: 16px 28px; flex-wrap: wrap; }
 
@@ -386,7 +397,9 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px 28px; fl
   .proof div { border-right: 0; border-bottom: 1px solid var(--line); }
   .proof div:last-child { border-bottom: 0; }
   .hero { padding: 56px 0 64px; }
+  .steps { grid-template-columns: 1fr 1fr; }
   .hero h1 { font-size: 38px; }
+  .steps { grid-template-columns: 1fr; }
   .hero-art { background-position: center 30%; }
   .crest img { height: 44px; }
   .card, .cap, .col, .person, .panel { padding: 22px 18px; }
@@ -430,7 +443,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px 28px; fl
 
 <main id="top">
   <section class="hero" aria-label="Introduction">
-    <div class="hero-art" role="img" aria-label="Alpha Clash key art"></div>
+    <div class="hero-art" role="img" aria-label="Dragon Ball Super key art"></div>
     <div class="wrap hero-copy">
       <p class="eyebrow">Trading card game publisher and studio</p>
       <h1>Licensed tabletop games, <em>designed to scale.</em></h1>
@@ -496,6 +509,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px 28px; fl
       <p class="lede">Alpha Clash is our original trading card game. Alongside it, the team has published and supported licensed games with partners including Crunchyroll and Studio Bones.</p>
       <div class="cards">
         <article class="card feature">
+          <img class="ac" src="assets/photos/alpha-clash-art.png" width="1141" height="1554" alt="Alpha Clash character art of an armored figure aiming a cannon">
           <span class="k">Original IP · 2021 to present</span>
           <h3>Alpha Clash</h3>
           <p>Created by Chief Creative Officer Ridge Kiley. Alpha Clash is a trading card game with core systems built to grow: player-versus-environment, competitive, and expansion-based play, plus organized play and a retail and direct-to-consumer business.</p>
@@ -520,10 +534,12 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px 28px; fl
           </article>
         </div>
       </div>
-      <figure class="shot">
-        <img src="assets/photos/clashcon-room.jpg" width="1600" height="1067" alt="Players at an Alpha Clash event, with Cosmic Conquest banners in the hall">
-        <figcaption>Alpha Clash organized play.</figcaption>
-      </figure>
+      <div class="steps">
+        <figure><img class="fit-ryu" src="assets/photos/ryu.png" width="1499" height="1205" alt="Street Fighter art of a fighter in a red headband"><figcaption><span>01</span> Design</figcaption></figure>
+        <figure><img class="fit-deku" src="assets/photos/deku.png" width="743" height="680" alt="My Hero Academia art of a hero wreathed in green lightning"><figcaption><span>02</span> Print</figcaption></figure>
+        <figure><img src="assets/photos/cards-playmat.png" width="1080" height="810" alt="Illustrated trading cards laid out across a playmat"><figcaption><span>03</span> Approve</figcaption></figure>
+        <figure><img src="assets/photos/championships.png" width="720" height="408" alt="Pokémon Championships regional banner"><figcaption><span>04</span> Deliver</figcaption></figure>
+      </div>
     </div>
   </section>
 
@@ -544,6 +560,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px 28px; fl
   </section>
 
   <section id="record" class="alt">
+    <div class="recband" role="img" aria-label="A packed hall of players at a trading card tournament"></div>
     <div class="wrap">
       <p class="eyebrow">Track record</p>
       <h2>Launches, programs, and play.</h2>
